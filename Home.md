@@ -28,3 +28,12 @@ Rota:
 - Zeen
 - Irina
 
+## Stand Up Agenda
+- decide on pairs/teams
+- decide what to work on
+- give points to trello tickets
+
+## Retro Agenda 
+- discuss what went well
+- How could we improve as a group
+- Each pair explain what they have done. Questions encouraged.
